@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Course Planner with Prerequisites\bin\Debug\Course Planner with Prerequisites.exe.config
+C:\Users\HP\source\repos\Course Planner with Prerequisites\bin\Debug\Course Planner with Prerequisites.exe
+C:\Users\HP\source\repos\Course Planner with Prerequisites\bin\Debug\Course Planner with Prerequisites.pdb
+C:\Users\HP\source\repos\Course Planner with Prerequisites\obj\Debug\Course Planner with Prerequisites.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Course Planner with Prerequisites\obj\Debug\Course Planner with Prerequisites.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Course Planner with Prerequisites\obj\Debug\Course Planner with Prerequisites.exe
+C:\Users\HP\source\repos\Course Planner with Prerequisites\obj\Debug\Course Planner with Prerequisites.pdb
